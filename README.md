@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/TusharPatil-20/LeetCode-Submission/tree/master/0047-permutations-ii) |
+| [0053-maximum-subarray](https://github.com/TusharPatil-20/LeetCode-Submission/tree/master/0053-maximum-subarray) |
 | [0120-triangle](https://github.com/TusharPatil-20/LeetCode-Submission/tree/master/0120-triangle) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/TusharPatil-20/LeetCode-Submission/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1202-smallest-string-with-swaps](https://github.com/TusharPatil-20/LeetCode-Submission/tree/master/1202-smallest-string-with-swaps) |
@@ -99,11 +100,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/TusharPatil-20/LeetCode-Submission/tree/master/0053-maximum-subarray) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/TusharPatil-20/LeetCode-Submission/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/TusharPatil-20/LeetCode-Submission/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/TusharPatil-20/LeetCode-Submission/tree/master/0053-maximum-subarray) |
 | [0120-triangle](https://github.com/TusharPatil-20/LeetCode-Submission/tree/master/0120-triangle) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/TusharPatil-20/LeetCode-Submission/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/TusharPatil-20/LeetCode-Submission/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
